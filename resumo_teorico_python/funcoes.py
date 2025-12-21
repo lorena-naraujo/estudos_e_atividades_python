@@ -66,6 +66,24 @@ print(variavel_local)  # Isso gerará um erro, pois variavel_local não é acess
 """
 
 
+# Funções recursivas
+
+'''As funções recursivas são aquelas que se chamam a si mesmas para resolver um problema. Elas são úteis
+quando um problema pode ser dividido em subproblemas menores do mesmo tipo.'''
+
+#Ex:
+
+def fatorial(n):
+    if n == 0 or n == 1:
+        return 1
+    else:
+        return n * fatorial(n - 1)
+    
+print(fatorial(5))  # Saída: 120
+
+
+
+
 
 
 
