@@ -272,3 +272,11 @@ print(texto.upper())
 texto = "42"
 print(texto.zfill(5))
 # Saída: 00042
+
+# Zip() => Junta os elementos de dois ou mais iteráveis em tuplas
+
+lista1 = ["a", "b", "c"]
+lista2 = [1, 2, 3]
+print(list(zip(lista1, lista2)))
+# Saída: [('a', 1), ('b', 2), ('c', 3)]
+
