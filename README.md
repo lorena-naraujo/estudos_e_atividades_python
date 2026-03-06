@@ -10,7 +10,7 @@ Além disso, uso este espaço para **praticar versionamento de código com Git e
 ## 🧩 Objetivos do Repositório
 - Consolidar o aprendizado de **Python** com prática constante.  
 - Aperfeiçoar o uso de **Git e GitHub** para versionamento e colaboração.  
-- Criar uma base sólida para projetos futuros em **cibersegurança**.
+- Criar uma base sólida para projetos futuros em **cibersegurança e backend**.
 
 ---
 
